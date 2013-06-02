@@ -12,7 +12,7 @@ CTCoreMessage *testMsg = [[CTCoreMessage alloc] init];
 [testMsg setSubject:@"This is a subject"];
 ```
 
-Once the message attributes have been set, all that is left is sending the message using CTSMTPConnection:
+Once the message attributes have been set, all that is left is sending the message using `CTSMTPConnection`:
 
 ```obj-c
 NSError *error;
@@ -33,7 +33,7 @@ That’s all.
 
 ## Working with IMAP
 
-Working with IMAP through MailCore is quite easy. First you need to instantiate a CTCoreAccount object and establish a connection like so:
+Working with IMAP through MailCore is quite easy. First you need to instantiate a `CTCoreAccount` object and establish a connection like so:
 
 ```obj-c
 CTCoreAccount *account = [[CTCoreAccount alloc] init];
