@@ -1,0 +1,1 @@
+if mailcore use any private apis  ? 
